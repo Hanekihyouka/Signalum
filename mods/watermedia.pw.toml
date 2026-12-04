@@ -1,13 +1,13 @@
 name = "WATERMeDIA: Multimedia API"
-filename = "watermedia-2.1.37.jar"
+filename = "watermedia-3.0.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "4a91d20d9a3aa8d66e01f7962d77c974ad538f4f"
+hash = "42c9c56024d7e30897e20336798a0f6f756df366"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7281929
+file-id = 9825928
 project-id = 869524

@@ -1,13 +1,13 @@
 name = "ViScriptShop"
-filename = "ViScriptShop-neoforge-1.21.1-1.2.2.4.jar"
+filename = "ViScriptShop-neoforge-1.21.1-1.2.5.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "20bdf9816a00f76e270ecfc2ef85ca3f60510ed7"
+hash = "3ff4845e846c976959d3003b1ad6129e5bf8f1e3"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9038445
+file-id = 9413061
 project-id = 1408178
