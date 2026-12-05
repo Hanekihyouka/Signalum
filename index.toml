@@ -233,6 +233,10 @@ file = "config/exmi/enable_config.json"
 hash = "2f94e95f34aed1d641950372aa56390b0f67e481fd8be317ece02ab92fef2504"
 
 [[files]]
+file = "config/extremesoundmuffler-client.toml"
+hash = "7273deef34fc16cc3c61d5cbe385a59ef9083ec0aa003856160e9eb51f1a0f6f"
+
+[[files]]
 file = "config/ferritecore-mixin.toml"
 hash = "b6c85cb392f799ed932ffe8d6051f48a283a0df3f8674acf4f8d89341836e686"
 
