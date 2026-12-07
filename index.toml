@@ -254,7 +254,7 @@ hash = "a1b0cf1bb3265288277062d172530c4b39d7c797acd356f7554d6bde6348345e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/2fac3f749f7ef3c6.snbt"
-hash = "c7572c4fa34ccbce2ea00c2e1e7ecd93d69fdf33904217cace16bc325e469dc1"
+hash = "c5728cc9f651a0b2e3582517683572ffeda49cdcdb54f642e6027501c32dd17e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/3f2917c04abcee15.snbt"
@@ -262,7 +262,7 @@ hash = "705109edde8dda473e50ccdfce09e53eda6b050f98c5546152a509217aadc843"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/428f0d5950e5865c.snbt"
-hash = "f64c964179c9b5f8e0365f0f6708aa82e39fb709a545dc245f244bf9d8386f1a"
+hash = "4424b070f47f51dcb14675dea8f05c4122ad45e2744e10a3102208ce562faeaa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/452efd912a5b1560.snbt"
@@ -270,15 +270,15 @@ hash = "89f5c928dcc9e8a6499b2918c0a182d1e79681ad35971b8021c85bd6363f983a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/4bff8ee3f588e006.snbt"
-hash = "4533428a0cddd71292585d26e3587a45a2240eff12103c988995cbe8fcb32ef4"
+hash = "bb99c86348d268d71a4aa40f78e0c188dd09d7ba2dfa47813bb0b4215bffebd4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/5907a5c7426898a0.snbt"
-hash = "75017d7f342b20ac243a7ed5d8a19d256cef6d75b484d5810a582968ccea65b1"
+hash = "41a0846836d0b58353fc9cfb6a5c1a0f02227ac61aa7ff4fb3091e8584323ffa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_0_index.snbt"
-hash = "bd63172f7bd17937cac756b3e6366e048558306fe8b8c4d95df0c03cf2d31acc"
+hash = "4098fc60c963893a8a88651e07ce53ba16b82c4c9114fad40da23c5591b9821e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_0_welcome.snbt"
@@ -290,7 +290,7 @@ hash = "6be608654230d66bf3ad79eba4d472555f123dafb24045d9da8cb744a5584c70"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_2_immersiveengineering.snbt"
-hash = "9bf88c10e230c8cc15142997a3552ccb3fae7da184c2686a7956f437a75e4475"
+hash = "136cd6f30ed632f53c64e420abad4d27ca01561f43136a83139b4fef0312481a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_3_ae2.snbt"
@@ -318,7 +318,7 @@ hash = "1d6faa9e1a76d13f3ab8558a3640158b1f0a54f624a4e37ddc3ef41ed4191058"
 
 [[files]]
 file = "config/ftbquests/quests/lang/zh_cn.snbt"
-hash = "54e04588f8a5b1572b98ba80fe3532e985cef92e5b24e296e8564d6cb74478fd"
+hash = "3f18763b618cc924597dc9af97808c8c9a65bf36233078c0ae39430ffb39159b"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/3758765027f3103c.snbt"
@@ -5273,10 +5273,6 @@ file = "kubejs/data/immersiveengineering/recipe/mineral/hematite.json"
 hash = "d4d8038ba2ee736d58dd678a4b558184d590dc6b5772e82374c23fa3bd1b3557"
 
 [[files]]
-file = "kubejs/data/mekmm/data_maps/item/item_replicator.json"
-hash = "7637bdb513932d562885fb33d22e8c06bea011c06688422baadd98c7aa8afbdd"
-
-[[files]]
 file = "kubejs/data/minecraft/advancement/nyaa.json"
 hash = "b6e130ac6d2d71863aa3ec202585735e77719ce6384b64cae6e1df6438d1109f"
 
@@ -5338,7 +5334,7 @@ hash = "f95105710f90ea2e7abada054db007454f1cba2f3d113b2ecfe401f504f98b9d"
 
 [[files]]
 file = "kubejs/server_scripts/utils/common.js"
-hash = "62f83d1c4a6ea2bbace326a2ae3c0daff841af639ac483969221c422b50076aa"
+hash = "0d90de13b17b768d684376c15be7a8a4d62180e07c7238d6d5900ddcfa9aaa58"
 
 [[files]]
 file = "kubejs/server_scripts/utils/conflicts.js"

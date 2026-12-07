@@ -98,8 +98,8 @@
 				type: "item"
 			}]
 			tasks: [{
-				id: "69812F7670A9BAF3"
-				item: { count: 1, id: "apotheosis:gem_dust" }
+				id: "1C6A3A1CA64C40E2"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(apothic_enchanting:cannot_be_converted_to_xp)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: -1.5d

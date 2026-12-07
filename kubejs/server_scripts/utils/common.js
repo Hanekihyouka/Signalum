@@ -1,6 +1,7 @@
 let allthelogs = []
 let alltheleaves = []
 let allthesaplings = []
+let allthefoods = [] //没用到，以备...
 
 function copyObjectIds(objectIds){
     let returnStringList = []
@@ -31,17 +32,36 @@ ServerEvents.tags('item', event => {
     allthelogs = copyObjectIds(logs)
     alltheleaves = copyObjectIds(leaves)
     allthesaplings = copyObjectIds(saplings)
+    let foods = []
     
     // All the foods
     Ingredient.all.getItemIds().forEach(i => {
         if(Item.of(i).getPrototype().get("minecraft:food")){
             event.add('c:foods', i)
+            foods.push(i)
         }
+    })
+    allthefoods = copyObjectIds(foods)
+})
+
+ServerEvents.generateData('last', event => {
+    // mekmm uu复制物品
+    const itemReplicatorDataMapValues = {};
+    function addReplicatorRecipe(id, cost) {
+        itemReplicatorDataMapValues[id] = {
+            uu_amount: cost
+        };
+    }
+
+    // 所有食物 mekmm 复制
+    // allthefoods.forEach(a =>{addReplicatorRecipe(a,1)})
+    addReplicatorRecipe('#c:foods',1)
+    event.json('mekmm:data_maps/item/item_replicator', {
+        values: itemReplicatorDataMapValues
     })
 })
 
 ServerEvents.recipes(imc => {
-
 // 树苗木头互换
     allthelogs.forEach(a =>{
         imc.stonecutting(a,'#minecraft:logs')
@@ -566,4 +586,14 @@ ServerEvents.recipes(imc => {
         )
     })
     imc.smelting('quark:myalite_crystal', 'quark:myalite')
+// 归零合成
+    
+    const Relics = ['leafy_mantle','springy_boot','kinetic_belt','reflective_necklace','jellyfish_necklace','midnight_mantle','roller_skate','chorus_staff','clot_of_time','piglin_mask','chef_hat','cut_glass_boot','rider_flute','ring_of_the_seven_deadly_sins','sphere_of_self_sacrifice','hunting_belt','experience_disperser','glitchy_mantle','ghostly_mantle','shield_of_retaliation']
+    
+    Relics.forEach(item =>{
+        imc.shapeless(
+            Item.of('relics:' + item, 1),
+            ['relics:' + item]
+        )
+    })
 })

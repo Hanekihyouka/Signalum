@@ -187,7 +187,7 @@
 			id: "6B2D9CED2D217C7A"
 			repeat_cooldown: 43200
 			rewards: [{
-				amount: 128
+				amount: 128L
 				id: "316C22A4A8F36A01"
 				type: "currency"
 			}]
@@ -208,7 +208,7 @@
 			id: "71270B2C1746FDB6"
 			repeat_cooldown: 43200
 			rewards: [{
-				amount: 128
+				amount: 128L
 				id: "6C882890982B0F11"
 				type: "currency"
 			}]
@@ -229,7 +229,7 @@
 			id: "34737C00054BDA7E"
 			repeat_cooldown: 43200
 			rewards: [{
-				amount: 128
+				amount: 128L
 				id: "3884FCD5FD1FDCC9"
 				type: "currency"
 			}]
@@ -250,7 +250,7 @@
 			id: "4845F5047131E920"
 			repeat_cooldown: 43200
 			rewards: [{
-				amount: 64
+				amount: 64L
 				id: "3461043C748D974F"
 				type: "currency"
 			}]
@@ -271,7 +271,7 @@
 			id: "7ECF99FF68DFAECC"
 			repeat_cooldown: 43200
 			rewards: [{
-				amount: 64
+				amount: 64L
 				id: "434C2844756A0D18"
 				type: "currency"
 			}]
@@ -292,7 +292,7 @@
 			id: "34906B4B8648DAB3"
 			repeat_cooldown: 43200
 			rewards: [{
-				amount: 64
+				amount: 64L
 				id: "50795CADC87D146D"
 				type: "currency"
 			}]
@@ -313,7 +313,7 @@
 			id: "639B184D9F0C1C8A"
 			repeat_cooldown: 43200
 			rewards: [{
-				amount: 32
+				amount: 32L
 				id: "5188BE9C672691A0"
 				type: "currency"
 			}]
@@ -334,7 +334,7 @@
 			id: "4FC5CD54E7F21A0A"
 			repeat_cooldown: 43200
 			rewards: [{
-				amount: 16
+				amount: 16L
 				id: "13C20C5A55AB91EE"
 				type: "currency"
 			}]
@@ -352,7 +352,7 @@
 			id: "5F5A3E6A1147AC2D"
 			repeat_cooldown: 43200
 			rewards: [{
-				amount: 144
+				amount: 144L
 				id: "4D80D689BDA69E7F"
 				type: "currency"
 			}]
@@ -370,7 +370,7 @@
 			id: "5C3DF06EA42FC78D"
 			repeat_cooldown: 43200
 			rewards: [{
-				amount: 144
+				amount: 144L
 				id: "371DE5622866FF3D"
 				type: "currency"
 			}]
@@ -388,7 +388,7 @@
 			id: "781E64E1FB7D784B"
 			repeat_cooldown: 43200
 			rewards: [{
-				amount: 144
+				amount: 144L
 				id: "0A62B38BBD8AB0A5"
 				type: "currency"
 			}]
@@ -406,7 +406,7 @@
 			id: "41123687AF5AAB88"
 			repeat_cooldown: 43200
 			rewards: [{
-				amount: 144
+				amount: 144L
 				id: "671FF3A31D723CF5"
 				type: "currency"
 			}]
@@ -424,7 +424,7 @@
 			id: "3E22C9A2D374833A"
 			repeat_cooldown: 43200
 			rewards: [{
-				amount: 144
+				amount: 144L
 				id: "27DC76E06BBFBE3D"
 				type: "currency"
 			}]
@@ -442,7 +442,7 @@
 			id: "630F5AD7F954AE32"
 			repeat_cooldown: 43200
 			rewards: [{
-				amount: 144
+				amount: 144L
 				id: "0F319B50A5BBEAD4"
 				type: "currency"
 			}]
@@ -460,7 +460,7 @@
 			id: "4A2E641143C26B31"
 			repeat_cooldown: 43200
 			rewards: [{
-				amount: 144
+				amount: 144L
 				id: "73803571AFFA98C3"
 				type: "currency"
 			}]
@@ -478,7 +478,7 @@
 			id: "3B2BC3190D6159B7"
 			repeat_cooldown: 43200
 			rewards: [{
-				amount: 144
+				amount: 144L
 				id: "65638240BB3A9C75"
 				type: "currency"
 			}]
@@ -544,7 +544,7 @@
 			id: "6CE0DADA3E7D1A98"
 			repeat_cooldown: 43200
 			rewards: [{
-				amount: 64
+				amount: 64L
 				id: "5706C5282ECE167D"
 				type: "currency"
 			}]
@@ -569,7 +569,7 @@
 			id: "15A45CDACA08E17E"
 			repeat_cooldown: 43200
 			rewards: [{
-				amount: 32
+				amount: 32L
 				id: "44DEEE0D6FB51128"
 				type: "currency"
 			}]
@@ -594,7 +594,7 @@
 			id: "4AC750E732162F56"
 			repeat_cooldown: 43200
 			rewards: [{
-				amount: 32
+				amount: 32L
 				id: "5827E18B254DC94B"
 				type: "currency"
 			}]
@@ -612,7 +612,7 @@
 			id: "24E70042AC6BCA86"
 			repeat_cooldown: 43200
 			rewards: [{
-				amount: 128
+				amount: 128L
 				id: "78340429DF052E1F"
 				type: "currency"
 			}]
@@ -631,52 +631,6 @@
 			}]
 			x: 2.5d
 			y: 3.5d
-		}
-		{
-			can_repeat: true
-			disable_toast: true
-			id: "1F3658891331321C"
-			rewards: [{
-				auto: "enabled"
-				command: "/coins add @p 2048"
-				id: "0993186944FBD837"
-				permission_level: 4
-				team_reward: true
-				type: "command"
-			}]
-			tasks: [{
-				consume_items: true
-				count: 2048L
-				id: "129E9732992DABDD"
-				item: { count: 1, id: "magic_coins:silver_coin" }
-				only_from_crafting: false
-				type: "item"
-			}]
-			x: 4.0d
-			y: 2.0d
-		}
-		{
-			can_repeat: true
-			disable_toast: true
-			id: "51688F4DEFFE1C59"
-			rewards: [{
-				auto: "enabled"
-				command: "/coins add @p 20480"
-				id: "3F0E989DAD2D83D0"
-				permission_level: 4
-				team_reward: true
-				type: "command"
-			}]
-			tasks: [{
-				consume_items: true
-				count: 2048L
-				id: "5B0322534AE94B80"
-				item: { count: 1, id: "magic_coins:gold_coin" }
-				only_from_crafting: false
-				type: "item"
-			}]
-			x: 5.5d
-			y: 2.0d
 		}
 	]
 }

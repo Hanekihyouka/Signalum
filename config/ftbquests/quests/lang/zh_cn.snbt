@@ -405,13 +405,18 @@
 		"{@pagebreak}"
 		""
 		"&6/rtp&r  在当前世界随机传送"
-		""
 		"&6/resourceworld tp &7&n资源世界名称&r  前往资源世界"
 		"&c资源世界不定期重置，请勿留置贵重物品"
 		""
 		"&3/trashcan&r 打开垃圾桶"
 		"&3/ftbquest openbook&r 打开任务书"
 		"&3/leaderboard&r 查看统计排行榜"
+		""
+		"&6/vault&r 打开个人保险箱"
+		"&6/enderchest&r 打开末影箱"
+		"&6/gift&r 发送礼物"
+		"&6/shop&r 打开商店"
+		"&6/market&r 打开市场"
 	]
 	quest.12AFC0CC115196DA.title: "实用命令"
 	quest.1326B2A2B2372AC9.quest_desc: [
@@ -740,13 +745,6 @@
 		"前期可以无需燃料处理熔炉冶炼，需要小心别把物品烧成灰了。"
 	]
 	quest.1E9B2D814F50A265.title: "&6鼓风机"
-	quest.1F3658891331321C.quest_desc: [
-		"提交 2048 银币到你的虚拟账户。"
-		""
-		"  奖励选择器会漂移，可能会被你的同队成员领取。"
-	]
-	quest.1F3658891331321C.quest_subtitle: "2,048"
-	quest.1F3658891331321C.title: "存钱"
 	quest.1F7DA060792D716A.quest_desc: [
 		"搅拌机用于制作&a液态混凝土&r和各种&a药水&r。"
 		""
@@ -2061,13 +2059,6 @@
 		"通常&a数字型采矿机&r会开采方块留下空气，这样会导致地下空洞刷怪。填充圆石可以避免这个现象。"
 	]
 	quest.515A60B89ED5440D.title: "&7造石机&8升级"
-	quest.51688F4DEFFE1C59.quest_desc: [
-		"提交 2048 金币到你的虚拟账户。"
-		""
-		"  奖励选择器会漂移，可能会被你的同队成员领取。"
-	]
-	quest.51688F4DEFFE1C59.quest_subtitle: "20,480"
-	quest.51688F4DEFFE1C59.title: "存钱"
 	quest.51D4761569E63F60.title: "脚部"
 	quest.51DE3157DE3E57B8.quest_desc: [
 		"订单的逻辑一以概之：&c发送材料，等待产物回流。&r"
@@ -3205,6 +3196,7 @@
 	]
 	quest.7F47E58E8D94439D.title: "如何烹饪"
 	quest.7F6BA87CC8C1B87E.quest_subtitle: "口区"
+	quest.7F76D568E40B4E11.quest_desc: ["自动收集物品到 me 网络中。"]
 	quest.7F831BA5FF936123.quest_desc: [
 		"多合成些&a置物台&r，你会需要它的。"
 		"&a冲压机&r和&a轧机&r用来制作板材和杆件。"
@@ -3241,6 +3233,7 @@
 	task.055D49546082D62F.title: "暴饮暴食"
 	task.055D67FDC1E85FEE.title: "旅行者护甲"
 	task.072711FDB1D3F9C9.title: "腾炎护甲"
+	task.07B4CECC194EEF55.title: "Any #c:ingots/steel"
 	task.0837FA64B9C50048.title: "伐木机械锯弹药"
 	task.08DA73B1AC17E5F5.title: "合成存储器"
 	task.0948E3E168F45A9B.title: "工业发酵机"
@@ -3266,11 +3259,13 @@
 	task.194776374F591632.title: "邮箱"
 	task.19752846C1A112CF.title: "Any #accessories:back"
 	task.1A33A098689DE034.title: "Any #c:ingots/steel"
+	task.1C6A3A1CA64C40E2.title: "Any #apothic_enchanting:cannot_be_converted_to_xp"
 	task.1E3ED8E56692CBAB.title: "mekasuit"
 	task.1F1A69738DE70DB6.title: "菌丝网络反应堆"
 	task.20E8F402DD286A4E.title: "Any #functionalstorage:fluid_drawer"
 	task.22981F0C87157892.title: "我知道了喵"
 	task.23D186249A999B8C.title: "石英切割刀"
+	task.29439CA596ECD30A.title: "Any #c:ingots/steel"
 	task.2BF1B8D20A3FCFA8.title: "纸箱"
 	task.2BF9E437F621AB01.title: "玩家商店"
 	task.2C1B1D314E190B80.title: "个人存储"

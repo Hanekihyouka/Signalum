@@ -113,7 +113,7 @@
 				item: { count: 1, id: "justdirethings:itemcollector" }
 				type: "item"
 			}]
-			x: 6.0d
+			x: 4.5d
 			y: 5.5d
 		}
 		{
@@ -233,7 +233,7 @@
 				item: { count: 1, id: "itemcollectors:basic_collector" }
 				type: "item"
 			}]
-			x: 5.5d
+			x: 4.5d
 			y: 4.5d
 		}
 		{
@@ -243,8 +243,8 @@
 				item: { count: 1, id: "mob_grinding_utils:absorption_hopper" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 5.5d
+			x: 4.5d
+			y: 3.5d
 		}
 		{
 			id: "0A472F8F80163CBD"
@@ -485,8 +485,8 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 4.5d
+			x: 6.5d
+			y: 3.5d
 		}
 		{
 			id: "16D47AE75C920ACC"
@@ -495,8 +495,8 @@
 				item: { count: 1, id: "justdirethings:fuel_canister" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 6.5d
+			x: 6.5d
+			y: 5.5d
 		}
 		{
 			icon: {
@@ -624,6 +624,16 @@
 			}]
 			x: 2.5d
 			y: -3.0d
+		}
+		{
+			id: "7F76D568E40B4E11"
+			tasks: [{
+				id: "2289757F4988A4B4"
+				item: { count: 1, id: "extendedae:vacuum_interface" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 6.5d
 		}
 	]
 }

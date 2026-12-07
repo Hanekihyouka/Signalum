@@ -342,7 +342,7 @@
 			shape: "hexagon"
 			tasks: [{
 				id: "07B4CECC194EEF55"
-				item: { count: 1, id: "mekanism:ingot_steel" }
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:ingots/steel)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
 			x: 4.0d
