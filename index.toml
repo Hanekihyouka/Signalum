@@ -5313,6 +5313,14 @@ file = "kubejs/data/hostilenetworks/data_models/twilightforest/wraith.json"
 hash = "d36cdb5ceb8f149152a86599d6b77ef7e520da27abff6c155c60d5409ad00f7b"
 
 [[files]]
+file = "kubejs/data/imc/curios/slots/player_upgrade.json"
+hash = "3e9fd14e051c1dc6e0edc9dba1d94af3c95ba6bbba3e9c1cdf8ddf959be091cb"
+
+[[files]]
+file = "kubejs/data/imc/curios/slots/stick.json"
+hash = "a71bca74d00e6616aec8448c4375d9b8d312869e62bceec0a2f7af57008553d5"
+
+[[files]]
 file = "kubejs/data/immersiveengineering/recipe/mineral/crystal.json"
 hash = "d7ff54b4e9084763ede42f4167092af7a3ca9a4d66e29c96cc527a5a0a498645"
 
