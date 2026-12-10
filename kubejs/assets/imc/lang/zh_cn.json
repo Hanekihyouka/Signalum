@@ -2,5 +2,16 @@
   "sidebar_button.ftblibrary.viscript_shop": "系统商店",
   "sidebar_button.ftblibrary.viscript_shop.open": "点击打开 或者使用/market",
   "sidebar_button.ftblibrary.vss_market": "玩家商店",
-  "sidebar_button.ftblibrary.vss_market.open": "点击打开 或者使用/shop"
+  "sidebar_button.ftblibrary.vss_market.open": "点击打开 或者使用/shop",
+  "curios.identifier.player_upgrade": "玩家升级",
+  "curios.modifiers.player_upgrade": "当装备在玩家升级栏时",
+  "curios.identifier.stick": "棍木",
+  "curios.modifiers.stick": "当装备在棍木栏时",
+  "item.imc.purple_shorts": "紫色短裤",
+  "item.imc.purple_g_shorts": "金边紫色短裤",
+  "item.imc.camellia": "山茶花",
+  "item.imc.golden_pufferfish": "金河豚",
+  "item.imc.stardrop": "星之果实",
+  "item.imc.meowmere": "彩虹猫之刀",
+  "item.imc.joja_cola": "joja可乐" 
 }

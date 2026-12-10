@@ -1,0 +1,4 @@
+#List of slots to create or modify.
+#See documentation for syntax: https://docs.illusivesoulworks.com/curios/configuration#slot-configuration
+#
+slots = ["id=stick;size=1;add_cosmetic=true","id=player_upgrade;size=2;add_cosmetic=true"]

@@ -1,12 +1,12 @@
 name = "imc-12th"
 author = "haneki"
-version = "1.12.5"
+version = "1.12.10"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "db7fd6f4990b74e0b42f0708445232f184057480ce8b91307d8aed3f6089d263"
+hash = "c52eded80b2a45e55036b4114f222a8a174008286a6ee2461a34da4685f4d77c"
 
 [versions]
 minecraft = "1.21.1"

@@ -209,6 +209,10 @@ file = "config/create-server.toml"
 hash = "d70105d77ee83e28601dad4d81465001a9a60cc45948f86ea59ded8a9e6f3875"
 
 [[files]]
+file = "config/curios-common.toml"
+hash = "987dec52527c95896380daab2864c35ceefffdf3e336b76f9658f2295b63e488"
+
+[[files]]
 file = "config/emi.css"
 hash = "910bf7a26d13da27592a95036f98bbfc7d6cb63cd15a75c88bce36e4d2d4b36d"
 
@@ -3133,12 +3137,48 @@ file = "kubejs/assets/iafjei/lang/zh_cn.json"
 hash = "0b4bdb8c2efea4930a5f8cf1bea3720d24e0602afd4454ae965b745b8b9fc7ab"
 
 [[files]]
+file = "kubejs/assets/imc/curios/slots/player_upgrade.json"
+hash = "3e9fd14e051c1dc6e0edc9dba1d94af3c95ba6bbba3e9c1cdf8ddf959be091cb"
+
+[[files]]
+file = "kubejs/assets/imc/curios/slots/stick.json"
+hash = "a71bca74d00e6616aec8448c4375d9b8d312869e62bceec0a2f7af57008553d5"
+
+[[files]]
 file = "kubejs/assets/imc/lang/en_us.json"
 hash = "21479ddd48c16be14c4c03f10f583b119681106a54003ea261d64d37ededb3db"
 
 [[files]]
 file = "kubejs/assets/imc/lang/zh_cn.json"
-hash = "7c3a9e7b5dc8e1e93277d54c94254d228f4092b5aa32cae138af63039cc97bcc"
+hash = "d64d281e916306b8a428bc9b467a2f33b049eb13a079e7496f9656e6413c7795"
+
+[[files]]
+file = "kubejs/assets/imc/textures/item/camellia.png"
+hash = "bda19bab30b07b2d0a03fe27a554cce691b7e6ec4b5ab9065e51c2c4ed4a3a59"
+
+[[files]]
+file = "kubejs/assets/imc/textures/item/golden_pufferfish.png"
+hash = "d99387b153c7cdb097abea008a0e55b4d0b5dd472af06bc68da5d66edd130b0d"
+
+[[files]]
+file = "kubejs/assets/imc/textures/item/joja_cola.png"
+hash = "00fcbe4595fa29ee0350c8d92751b286b93e43d53158daca29e54e5be6bcf9a5"
+
+[[files]]
+file = "kubejs/assets/imc/textures/item/meowmere.png"
+hash = "12fa54e50527f31e50a8df951a5d498b2493a120f244e5680c93929e795cdd41"
+
+[[files]]
+file = "kubejs/assets/imc/textures/item/purple_g_shorts.png"
+hash = "e1747a0f877657e6e2a29c55750c50dc14617ecdf105fe980f673912923b3df8"
+
+[[files]]
+file = "kubejs/assets/imc/textures/item/purple_shorts.png"
+hash = "0e052d2a73d0ff7fb73e04919bdaa7c42866d6ec4318c34c8a5e4c8a79ad1f76"
+
+[[files]]
+file = "kubejs/assets/imc/textures/item/stardrop.png"
+hash = "9ad1e7a7e0fb851d46eeb1ce2c37a59d69176c3e9a39e42ca0853442f3b0b3dc"
 
 [[files]]
 file = "kubejs/assets/imc/textures/questpics/ae2/12dda1d74f53a5715c6c1e261c25b6a2.png"
@@ -3303,6 +3343,14 @@ hash = "9eee0d93d53162a70c7e76a61b02b7119d1df2cff7099357e5d1a30571c30d2a"
 [[files]]
 file = "kubejs/assets/imc/textures/questpics/misc/c1645b5abb04dd290084367ed39ffd21.png"
 hash = "4b5a97fefc63d15c8ceb789108152c8b0f6bffd9fbd8fe820041e43c2805c553"
+
+[[files]]
+file = "kubejs/assets/imc/textures/slot/empty_player_upgrade_slot.png"
+hash = "b7507acd6ced2f7d4897ecc3a645b2d1828ba6e6eb7daea19d7df2154e1742a9"
+
+[[files]]
+file = "kubejs/assets/imc/textures/slot/empty_stick_slot.png"
+hash = "00016fcea88efc2a21151ef68a6d3c8a7d03e7dc7d40d610632be0f013fb50d1"
 
 [[files]]
 file = "kubejs/assets/immersive_aircraft/lang/zh_cn.json"
@@ -5334,7 +5382,7 @@ hash = "f95105710f90ea2e7abada054db007454f1cba2f3d113b2ecfe401f504f98b9d"
 
 [[files]]
 file = "kubejs/server_scripts/utils/common.js"
-hash = "0d90de13b17b768d684376c15be7a8a4d62180e07c7238d6d5900ddcfa9aaa58"
+hash = "e851f20949c7cd3e72a946bc4ec2e34f9d51e1f8e4be5b6601642c2fcf2f0aff"
 
 [[files]]
 file = "kubejs/server_scripts/utils/conflicts.js"
@@ -5345,8 +5393,8 @@ file = "kubejs/server_scripts/utils/remove_recipes_from_banlist.js"
 hash = "e0821df7905625e11e513b409716ecb7692919f9d59c1225c36d17c9cbfce5a9"
 
 [[files]]
-file = "kubejs/startup_scripts/main.js"
-hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
+file = "kubejs/startup_scripts/registry/items.js"
+hash = "609cd96eba9b9dec1a4579a1be5227601593c4f31975dd8d0e57100fbe433c2e"
 
 [[files]]
 file = "mods/WorldEditCUI-NeoForge-1.21.1+01-SNAPSHOT-PATCHED.jar"
